@@ -84,7 +84,7 @@ Space Shooter — аркадный шутер в духе классики: ле
 **Genre:** Shooter / Arcade
 **Tags:** `space`, `arcade`, `shooter`, `singleplayer`, `2d`, `free`, `browser`
 **Pricing:** No payments (free)
-**Uploads:** `SpaceShooter_v1.1.exe` (Windows), `SpaceShooter_Setup_v1.1.exe` (installer)
+**Uploads:** `SpaceShooter_v1.2.exe` (Windows), `SpaceShooter_Setup_v1.2.exe` (installer)
 **Cover image:** `site/assets/screenshots/og-cover.png` (1200×630)
 **Screenshots:** gameplay1.png, gameplay2.png, gameplay3.png
 

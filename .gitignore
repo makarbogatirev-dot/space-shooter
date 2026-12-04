@@ -9,9 +9,9 @@ server/_log.txt
 __pycache__/
 *.pyc
 
-# Сборка игры
-space_shuter v1.0/build/
-space_shuter v1.0/dist/
+# Сборка игры (все версии: build/ и dist/ — артефакты PyInstaller)
+space_shuter v1.*/build/
+space_shuter v1.*/dist/
 
 # Артефакты сборки установщика (готовые exe лежат в site/download/)
 installer_output/
